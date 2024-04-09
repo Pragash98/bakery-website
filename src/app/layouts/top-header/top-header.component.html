@@ -1,0 +1,45 @@
+<!-- Main navbar -->
+<div class="navbar navbar-dark navbar-expand-lg navbar-static border-bottom border-bottom-white border-opacity-10">
+	<div class="container-fluid">
+
+		<div class="d-flex d-lg-none me-2">
+			<button type="button" class="navbar-toggler sidebar-mobile-main-toggle rounded-pill">
+				<i class="ph-list"></i>
+			</button>
+		</div>
+
+		<div class="navbar-brand flex-1 flex-lg-0">
+			<a [routerLink]="['/dashboard']" class="d-inline-flex align-items-center">
+				<img src="assets/images/iit-madras-logo.png" class="h-32px">
+				<h1 class="d-none d-sm-inline-block h-24px ms-3 text-white" > IITM </h1>
+			</a>
+		</div>
+
+		<ul class="nav flex-row justify-content-end order-1 order-lg-2">
+			<li class="nav-item nav-item-dropdown-lg dropdown ms-lg-2">
+				<a href="#" class="navbar-nav-link align-items-center rounded-pill p-1" data-bs-toggle="dropdown">
+					<img src="assets/images/users/user.jpg" class="w-32px h-32px rounded-pill" alt="">
+					<span class="d-none d-lg-inline-block mx-lg-2">{{account.full_name | titlecase}}</span>
+				</a>
+
+				<div class="dropdown-menu dropdown-menu-end">
+					<a [routerLink]="['/profile']" class="dropdown-item">
+						<i class="ph-user-circle me-2"></i>
+						My profile
+					</a>
+					<div class="dropdown-divider"></div>
+					<a href="#" class="dropdown-item">
+						<i class="ph-gear me-2"></i>
+						Account settings
+					</a>
+					<a (click)="logout()" class="dropdown-item cursor_pointer">
+						<i class="ph-sign-out me-2"></i>
+						Logout
+					</a>
+				</div>
+			</li>
+		</ul>
+
+	</div>
+</div>
+<!-- /main navbar -->

@@ -1,0 +1,76 @@
+/* You can add global styles to this file, and also import other style files */
+app-root {
+	display: flex;
+	flex-grow: 1;
+}
+
+app-login {
+	display: flex;
+	flex-grow: 1;
+}
+
+app-main {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+app-navbar {
+	display: flex;
+}
+
+app-dashboard {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+app-profile {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+app-error {
+	display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+}
+
+app-forbidden {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+app-signup {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+app-forgot-pwd {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+.page-content {
+	max-height: 93.5vh;
+}
+
+.adjecent_content {}
+
+@media (min-width: 992px) {
+	.adjecent_content {
+		margin-left: calc(var(--spacer) * 2 + var(--icon-font-size));
+	}
+}
+
+.login_page_content {
+	max-height: 100vh !important;
+}
+
+.cursor_pointer {
+	cursor: pointer;
+}
