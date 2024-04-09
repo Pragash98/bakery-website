@@ -29,6 +29,7 @@ import { AuthInterceptor } from './shared/interceptor/auth.interceptor';
 
 import { LoginService } from './services/login.service';
 import { UserService } from './services/user.service';
+import { ProductService } from './services/product.service';
 
 import { MustMatchDirective } from './shared/directives/must-match.directive';
 
@@ -67,7 +68,8 @@ import { MustMatchDirective } from './shared/directives/must-match.directive';
 			multi: true
 		},
 		LoginService,
-		UserService
+		UserService,
+		ProductService
 	],
 	schemas: [CUSTOM_ELEMENTS_SCHEMA],
 	bootstrap: [AppComponent]

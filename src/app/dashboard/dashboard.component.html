@@ -76,3 +76,31 @@
 			</div>
 		</div> -->
 		<!-- /content area -->
+
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-4" *ngFor="let product of products">
+					<div class="card">
+						<img class="card-img-top img-fluid" src="data:image/jpeg;base64,{{product.itemImage}}" alt="">
+		
+						<div class="card-body">
+							<h5 class="card-title">{{ product.product_name }}</h5>
+							<p class="card-text">{{ product.category_name }}</p>
+						</div>
+		
+						<div class="card-footer d-flex justify-content-between">
+							<span class="text-muted">{{ product.price }}</span>
+							<span class="hstack gap-1">
+								<i class="ph-star fs-base text-warning"></i>
+								<i class="ph-star fs-base text-warning"></i>
+								<i class="ph-star fs-base text-warning"></i>
+								<i class="ph-star fs-base text-warning"></i>
+								<i class="ph-star-half fs-base text-warning"></i>
+								<span class="text-muted ms-1">({{ product.numReviews }})</span>
+							</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
