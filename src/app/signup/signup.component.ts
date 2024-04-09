@@ -41,22 +41,9 @@ export class SignupComponent implements OnInit {
 		this.userService.create(this.userObj, this.file).subscribe(res => {
 			this.toastr.success('User created', 'User!');
 			this.isSaving = false;
-			this.loginService.login({
-				username: this.userObj.username,
-				password: this.userObj.password,
-				grant_type: environment.grantType,
-				client_id: environment.keycloakClientId,
-				client_secret: environment.keycloakClientSecret,
-				realm: environment.keycloakRealm,
-				scope: environment.scope
-			}).then(() => {
-				if (this.router.url === '/signup') {
-					this.router.navigate(['/dashboard']);
-					this.toastr.success('Login success', 'User!');
-				}
-			}).catch(() => {
-				this.toastr.error('User login failed', 'User!')
-			});
+			if (this.router.url === '/signup') {
+				this.router.navigate(['/login']);
+			}
 		}, error => {
 			this.isSaving = false;
 			this.toastr.error('User creation failed', 'User!');

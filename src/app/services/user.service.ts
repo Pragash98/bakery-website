@@ -23,9 +23,9 @@ export class UserService {
 				formData.append(key, userObj[key]);	
 			}
 		});
-		if (file && file.name)
-			formData.append('img_url', file);
+		// if (file && file.name)
+		// 	formData.append('img_url', file);
 
-		return this.http.post<any>(`${environment.resourceUrl}/users`, formData);
+		return this.http.post<any>(`${environment.resourceUrl}/user/create_user`, formData);
 	}
 }
