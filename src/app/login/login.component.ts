@@ -32,10 +32,6 @@ export class LoginComponent implements OnInit {
 			username: this.email,
 			password: this.password,
 			grant_type: environment.grantType,
-			client_id: environment.keycloakClientId,
-			client_secret: environment.keycloakClientSecret,
-			realm: environment.keycloakRealm,
-			scope: environment.scope
 		}).then(() => {
 			this.authenticationError = false;
 			if (this.router.url === '/login') {
